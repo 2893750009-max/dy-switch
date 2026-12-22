@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "note": "true = 允许运行；false = 全部停用",
   "updated": "2026-12-22"
 }
